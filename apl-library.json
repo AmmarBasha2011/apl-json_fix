@@ -1,20 +1,20 @@
 {
-  "name": "json_fix",
-  "package": "json_fix",
-  "version": "1.0.0",
-  "title": "مكتبة json_fix — مكتبة json_fix للغة APL للغة APL",
-  "description": "مكتبة json_fix للغة APL. كلمات عربية للغة APL تلف حزمة json_fix.",
-  "entry": "json_fix_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "json_fix"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "json_fix"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-json_fix"
+ "name": "json_fix",
+ "package": "json_fix",
+ "version": "1.0.0",
+ "title": "مكتبة json_fix للغة APL",
+ "description": "مكتبة json_fix للغة APL. كلمات عربية للغة APL تلف حزمة json_fix.",
+ "entry": "json_fix_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "json_fix"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "json_fix"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-json_fix"
 }
