@@ -3,7 +3,7 @@
  "package": "json_fix",
  "version": "1.0.0",
  "title": "مكتبة json_fix للغة APL",
- "description": "مكتبة json_fix للغة APL. كلمات عربية للغة APL تلف حزمة json_fix.",
+ "description": "تخصيص ترميز JSON للأصناف المخصّصة بأسماء عربية: ترميز الكائنات والقيم.",
  "entry": "json_fix_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
